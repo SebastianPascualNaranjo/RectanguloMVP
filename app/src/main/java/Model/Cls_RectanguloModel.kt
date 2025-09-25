@@ -14,7 +14,7 @@ class Cls_RectanguloModel: Rectangulocontract.RectanguloModel {
         lado1: Float,
         lado2: Float
     ): Float {
-        return lado1+lado2
+        return 2 * (lado1+lado2)
     }
 
     override fun VerificarRectangulo(lado1: Float, lado2: Float): Boolean {

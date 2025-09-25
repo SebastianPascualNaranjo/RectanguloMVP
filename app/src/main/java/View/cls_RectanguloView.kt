@@ -15,9 +15,9 @@ class cls_RectanguloView: Rectangulocontract.RectanguloVista {
 
 
         println("--- Calculadora de Rectangulos ---")
-        println("Captura el lado 1 del rectangulo")
+        println("Captura la base del rectangulo")
         val l1 = readln().toFloat()
-        println("Captura el lado 2 del rectangulo")
+        println("Captura la altura del rectangulo")
         val l2 = readln().toFloat()
 
 
@@ -41,12 +41,12 @@ class cls_RectanguloView: Rectangulocontract.RectanguloVista {
     }
 
     override fun ShowTipo(Tipo: String) {
-        println("El Triangulo Capturado es : ${Tipo}")
+        println("El Rectangulo Capturado es : ${Tipo}")
         TODO("Not yet implemented")
     }
 
     override fun ShowError() {
-        println("El triangulo Capturado no es posible segunsus lados")
+        println("El Rectangulo Capturado no es posible segun sus lados")
         TODO("Not yet implemented")
     }
 }

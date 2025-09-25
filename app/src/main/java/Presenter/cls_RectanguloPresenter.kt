@@ -8,8 +8,8 @@ class cls_RectanguloPresenter(private val vista: Rectangulocontract.RectanguloVi
 
     override fun CalculaArea(lado1: Float, lado2: Float) {
         if(modelo.VerificarRectangulo(lado1,lado2)){
-            val a=modelo.CalcularArea(lado1,lado2)
-            vista.ShowArea(Area = a)
+            val area=modelo.CalcularArea(lado1,lado2)
+            vista.ShowArea(area)
         }else{
             vista.ShowError()
         }
@@ -29,10 +29,13 @@ class cls_RectanguloPresenter(private val vista: Rectangulocontract.RectanguloVi
         lado2: Float
     ) {
         TODO("Not yet implemented")
-        if(modelo.VerificarRectangulo(lado1,lado2)){
+        if(modelo.VerificarRectangulo(lado1,lado2))
+        {
             val t=modelo.CalcularTipoRectangulo(lado1,lado2)
             vista.ShowTipo(t)
-        }else{
+        }
+        else
+        {
             vista.ShowError()
         }
     }
